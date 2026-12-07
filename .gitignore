@@ -1,0 +1,23 @@
+# data - never publish
+*.db
+*.db-*
+backups/
+OLD PROJECT/
+*.xlsx
+*.pdf
+*.doc
+*.docx
+
+# the only Word file allowed: the generic demo template
+!templates/proposal_template.docx
+templates/uploads/
+
+# secrets and local files
+.streamlit/secrets*
+.env
+.venv/
+__pycache__/
+*.pyc
+.claude/
+.vscode/
+PROJECT_BRIEF.md

@@ -1,0 +1,40 @@
+# Made from colors.py. Change colours there, then run: python colors.py
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1B7F34"
+backgroundColor = "#F4F6F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+linkColor = "#1B7F34"
+borderColor = "#E1E7E3"
+dataframeBorderColor = "#E1E7E3"
+dataframeHeaderBackgroundColor = "#F8FAF9"
+redBackgroundColor = "#FBE1E1"
+redTextColor = "#9B2222"
+yellowBackgroundColor = "#FBEFD2"
+yellowTextColor = "#7F4A00"
+orangeBackgroundColor = "#FBEFD2"
+orangeTextColor = "#7F4A00"
+greenBackgroundColor = "#DAF2E1"
+greenTextColor = "#11602A"
+blueBackgroundColor = "#E1EDFB"
+blueTextColor = "#17549B"
+showWidgetBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseFontSize = 14
+baseRadius = "8px"
+buttonRadius = "8px"
+headingFontSizes = ["28px", "18px", "18px"]
+headingFontWeights = [700, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#12261B"
+secondaryBackgroundColor = "#1E3A2A"
+textColor = "#D5E3DA"
+linkColor = "#D5E3DA"
+borderColor = "#1E3A2A"
+primaryColor = "#1B7F34"
