@@ -24,7 +24,22 @@ A **Settings** page holds company details, staff and editable lists, and imports
 
 ## Screenshots
 
-_Coming soon._
+All screenshots show made-up demo data.
+
+### Enquiry
+![Enquiry list with status and conversion rate](screenshots/enquiry.png)
+
+### Quotation
+![Quotation list with quoted and confirmed value](screenshots/quotation.png)
+
+### Projects
+![Project board by stage with balance due](screenshots/projects.png)
+
+### AMC
+![Maintenance contracts with next visit due](screenshots/amc.png)
+
+### Service
+![Service tickets with priority and status](screenshots/service.png)
 
 ## How to run
 
